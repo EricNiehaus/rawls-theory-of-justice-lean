@@ -1,0 +1,6 @@
+name = "rawls-theory-of-justice-lean"
+defaultTargets = ["Rawls"]
+
+[[lean_lib]]
+name = "Rawls"
+roots = ["Rawls.RawlsTheoryOfJustice"]
